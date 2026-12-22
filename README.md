@@ -18,7 +18,7 @@
 
 <img align="right" width="380" src="https://media.giphy.com/media/CVtNe84hhYF9u/giphy.gif" alt="Animated digital face made of glowing lines" />
 
-<p>I'm a Software Engineering student at <b>ICET (iCD 124)</b> in Colombo, Sri Lanka. I love building digital experiences and learning how good software is put together.</p>
+<p>I'm a Software Engineering student at <b>ICET (iCD 124)</b> in Panadura, Sri Lanka. I love building digital experiences and learning how good software is put together.</p>
 
 <ul>
   <li>👷 <b>Working on:</b> core software development and full-stack skills</li>
